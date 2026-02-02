@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Kotlin Project</string>
+
+    <string name="Home">Home</string>
+    <string name="Settings">Settings</string>
+    <string name="Info">Info</string>
+</resources>
